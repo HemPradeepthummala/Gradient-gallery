@@ -2,6 +2,47 @@
   margin: 0px;
 }
 
+:root {
+  --width: 18vw;
+  --height: 100vh;
+}
+.side-bar {
+  width: var(--width);
+  height: var(--height);
+  background-color: burlywood;
+  position: absolute;
+  top: -1px;
+  left: -1px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 143px;
+  height: var(--height);
+}
+
+.frame {
+  width: 320px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.canvas {
+  width: auto;
+  height: 320px;
+}
+
+.title {
+  font-size: 1.6em;
+  padding-left: 6px;
+  font-weight: 400;
+  line-height: 1.6em;
+  font-family: "EB Garmond", serif;
+  background-color: burlywood;
+}
+
 /* with Black */
 
 .red-black {
@@ -35,8 +76,8 @@
 
 .cyan-black,
 .combi {
-  background-image: linear-gradient(cyan,#FF5722 70%);
-} 
+  background-image: linear-gradient(cyan, #ff5722 70%);
+}
 /* 
 Red
 Orange
