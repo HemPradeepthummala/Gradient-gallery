@@ -1,0 +1,61 @@
+* {
+  margin: 0px;
+}
+
+.main {
+  height: 100vh;
+  width: 100vw;
+}
+/* with Black */
+
+.red-black {
+  background-image: linear-gradient(#d00d0dd8, black);
+}
+
+.orange-black,
+.combi {
+  background-image: linear-gradient(orange, black 80%);
+}
+
+.yellow-black,
+.combi {
+  background-image: linear-gradient(rgb(253 218 34), orange);
+} /* ignore */
+
+.magenta-black,
+.combi {
+  background-image: linear-gradient(45deg, #d933e5, #00bcd4);
+}
+
+.beige-black,
+.combi {
+  background-image: linear-gradient(beige, brown 70%);
+}
+
+.navy-black,
+.combi {
+  background-image: linear-gradient(#3f30c5, black 80%);
+}
+
+.cyan-black,
+.combi {
+  background-image: linear-gradient(cyan,#FF5722 70%);
+} 
+/* 
+Red
+Orange
+Yellow
+Green
+Blue
+Purple
+Magenta
+Cyan
+Teal
+Lime Green
+Maroon
+Navy Blue
+Beige
+Brown
+White
+Black
+*/

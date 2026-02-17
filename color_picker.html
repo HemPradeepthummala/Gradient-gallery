@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>color picker</title>
+    <style>
+      * {
+        margin: 0px;
+      }
+      :root {
+        --primary-color: white;
+        --secondary-color: black;
+      }
+      .main {
+        height: 100vh;
+        width: 100vw;
+        background-color: white;
+        display: flex;
+      }
+      .main > div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      h1 {
+        font-size: 120px;
+      }
+
+      .semi {
+        width: 50%;
+        height: 100vh;
+      }
+      #semi-1 {
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+      }
+      #semi-2 {
+        color: var(--primary-color);
+        background-color: var(--secondary-color);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="semi" id="semi-1"><h1>Hem</h1></div>
+      <div class="semi" id="semi-2"><h1>Hem</h1></div>
+    </div>
+  </body>
+</html>
