@@ -1,0 +1,161 @@
+<html>
+  <head>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-image: linear-gradient(45deg, rgb(0,0,20),rgb(255,255,255,0.5));
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, 150px);
+        gap: 20px;
+        place-items: center;
+        width: 830px;
+        margin: 20px auto;
+      }
+
+      .card {
+        border: 1px solid rgba(0, 0, 0, 0.2);
+        --sheen: linear-gradient(
+          15deg,
+          rgba(255, 255, 255, 0.3),
+          rgba(255, 255, 255, 0.6),
+          rgba(255, 255, 255, 0.3)
+        );
+        --angle: 225deg;
+      }
+
+      .card-img {
+        height: 150px;
+        width: 150px;
+        background-image: var(--g1);
+      }
+
+      .grad-1 {
+        --g1: linear-gradient(var(--angle), rebeccapurple, tomato);
+        --g2: linear-gradient(270deg, rebeccapurple, tomato);
+      }
+
+      .grad-2 {
+        --g1: linear-gradient(var(--angle), mediumseagreen, lightseagreen);
+        --g2: linear-gradient(270deg, mediumseagreen, lightseagreen);
+      }
+
+      .grad-3 {
+        --g1: linear-gradient(var(--angle), orange, chartreuse);
+        --g2: linear-gradient(270deg, orange, chartreuse);
+      }
+
+      .grad-4 {
+        --g1: linear-gradient(var(--angle), hotpink, steelblue);
+        --g2: linear-gradient(270deg, hotpink, steelblue);
+      }
+
+      .grad-5 {
+        --g1: linear-gradient(var(--angle), beige, coral);
+        --g2: linear-gradient(270deg, beige, coral);
+      }
+
+      .grad-6 {
+        --g1: linear-gradient(var(--angle), firebrick, indianred);
+        --g2: linear-gradient(270deg, firebrick, indianred);
+      }
+
+      .grad-7 {
+        --g1: linear-gradient(var(--angle), crimson, gold);
+        --g2: linear-gradient(270deg, crimson, gold);
+      }
+
+      .grad-8 {
+        --g1: repeating-linear-gradient(var(--angle), dodgerblue, dodgerblue 10%, white 10%, white 20%);
+        --g2: linear-gradient(315deg, dodgerblue, white);
+      }
+
+      .grad-9 {
+        --g1: repeating-linear-gradient(var(--angle), dodgerblue, crimson);
+        --g2: linear-gradient(315deg, dodgerblue, crimson);
+      }
+
+      .title {
+        padding: 5px 0px;
+        text-align: center;
+        color: rgba(0, 0, 0, 0.7);
+        background-image: var(--sheen), var(--g2);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="gallery">
+      <div class="card grad-1">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-2">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-3">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-4">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-5">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-6">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-7">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-1">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-2">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-3">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-4">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-5">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-6">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-7">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-8">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+      <div class="card grad-9">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
+    </main>
+  </body>
+</html>
