@@ -8,7 +8,11 @@
 
       body {
         font-family: Arial, Helvetica, sans-serif;
-        background-image: linear-gradient(45deg, rgb(0,0,20),rgb(255,255,255,0.5));
+        background-image: linear-gradient(
+          45deg,
+          rgb(0, 0, 20),
+          rgb(255, 255, 255, 0.5)
+        );
       }
 
       .gallery {
@@ -73,13 +77,24 @@
       }
 
       .grad-8 {
-        --g1: repeating-linear-gradient(var(--angle), dodgerblue, dodgerblue 10%, white 10%, white 20%);
+        --g1: repeating-linear-gradient(
+          var(--angle),
+          dodgerblue,
+          dodgerblue 10%,
+          white 10%,
+          white 20%
+        );
         --g2: linear-gradient(315deg, dodgerblue, white);
       }
 
       .grad-9 {
         --g1: repeating-linear-gradient(var(--angle), dodgerblue, crimson);
         --g2: linear-gradient(315deg, dodgerblue, crimson);
+      }
+
+      .grad-10 {
+        --g1: repeating-linear-gradient(var(--angle), gold, chartreuse);
+        --g2: linear-gradient(315deg, gold, chartreuse);
       }
 
       .title {
@@ -92,6 +107,10 @@
   </head>
   <body>
     <main class="gallery">
+      <div class="card grad-10">
+        <div class="card-img"></div>
+        <div class="title">Gradient 1</div>
+      </div>
       <div class="card grad-1">
         <div class="card-img"></div>
         <div class="title">Gradient 1</div>
