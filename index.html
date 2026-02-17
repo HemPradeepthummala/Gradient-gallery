@@ -1,10 +1,27 @@
+<!-- Gallery template -->
 <!doctype html>
 <html lang="en">
   <head>
     <title>Red-Black</title>
     <link rel="stylesheet" href="/style.css" />
+    <style>
+      .side-bar {
+        min-width: 18vw;
+        height: 100vh;
+        background-color: burlywood;
+        position: absolute;
+        top: -1px;
+        left: -1px;
+      }
+    </style>
   </head>
   <body>
-    <div class="main combi"></div>
+    <div class="side-bar" id="nav-bar"></div>
+    <div class="main" id="gallery">
+      <div class="canvas">
+        <div class="red-black"></div>
+        <h3 class="title">Red-Black</h3>
+      </div>
+    </div>
   </body>
 </html>
